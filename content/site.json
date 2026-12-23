@@ -1,0 +1,19 @@
+{
+  "name": "ペトコス（PetCos）",
+  "shortName": "ペトコス",
+  "tagline": "ペットフード・消耗品の公式データ逆引きコスパ比較",
+  "description": "犬種・猫種・体重・年齢から、主要ドッグフード・キャットフード・トイレ砂・ペットシーツの1日あたり・月額コストと消費量をメーカー公式給与量表ベースで比較・逆引きできるサイトです。",
+  "origin": "https://pet.nexeed-lab.com",
+  "defaultOgImage": "/og-default.svg",
+  "operator": "Nexeed Lab",
+  "operatorUrl": "https://nexeed-lab.com/",
+  "verifiedDate": "2026-12-23",
+  "prLabel": "PR・広告を含みます｜当サイトはAmazonアソシエイト・プログラムおよび各種アフィリエイトプログラムに参加しています。",
+  "affiliate": {
+    "amazonAssociateTag": "nexeedpet-22",
+    "amazonStoreId": "sunpou-22",
+    "amazonTagEnabled": true,
+    "aspReady": true,
+    "note": "Amazonアソシエイト専用トラッキングID（nexeedpet-22）を一元管理しています。プレミアムフードはASP提携後に専用リンクへ差し替え可能です。"
+  }
+}

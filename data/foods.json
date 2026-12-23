@@ -1,0 +1,864 @@
+[
+  {
+    "slug": "canagan-dog-chicken",
+    "species": "dog",
+    "brand": "カナガン（レティシアン）",
+    "name": "カナガンドッグフード チキン",
+    "category": "プレミアム・グレインフリー",
+    "lifeStages": [
+      "puppy",
+      "adult",
+      "senior"
+    ],
+    "packageGrams": 2000,
+    "priceYen": 5456,
+    "priceType": "公式通販通常価格（税込）",
+    "priceNote": "税抜4,960円。定期コース・まとめ買い割引あり（公式ページ参照）。",
+    "otherPackages": [],
+    "kcalPer100g": 376,
+    "feedingGuideBasis": "成犬（1歳〜）公式給与量目安（1-5kg:25-80g〜31-35kg:315-360g）",
+    "feedingTable": [
+      {
+        "weightKg": 1,
+        "gramsPerDay": 25
+      },
+      {
+        "weightKg": 5,
+        "gramsPerDay": 80
+      },
+      {
+        "weightKg": 10,
+        "gramsPerDay": 140
+      },
+      {
+        "weightKg": 15,
+        "gramsPerDay": 190
+      },
+      {
+        "weightKg": 20,
+        "gramsPerDay": 235
+      },
+      {
+        "weightKg": 25,
+        "gramsPerDay": 275
+      },
+      {
+        "weightKg": 30,
+        "gramsPerDay": 315
+      },
+      {
+        "weightKg": 35,
+        "gramsPerDay": 360
+      }
+    ],
+    "stageTables": {
+      "puppy": [
+        {
+          "weightKg": 1,
+          "gramsPerDay": 80
+        },
+        {
+          "weightKg": 5,
+          "gramsPerDay": 90
+        },
+        {
+          "weightKg": 10,
+          "gramsPerDay": 170
+        },
+        {
+          "weightKg": 15,
+          "gramsPerDay": 190
+        },
+        {
+          "weightKg": 20,
+          "gramsPerDay": 230
+        },
+        {
+          "weightKg": 25,
+          "gramsPerDay": 320
+        }
+      ]
+    },
+    "highlights": [
+      "放し飼いチキン使用のグレインフリー（穀物不使用）",
+      "全犬種・全年齢対応（子犬2ヶ月〜シニア犬まで）",
+      "小粒リング形状で小型犬でも噛み砕きやすい設計"
+    ],
+    "affiliateChannel": "asp",
+    "officialUrl": "https://www.canagandogfood.co.jp/",
+    "amazonKeyword": "カナガンドッグフード チキン 2kg",
+    "sourceUrl": "https://www.canagan.jp/products/dog",
+    "feedingSourceUrl": "https://www.canagandogfood.co.jp/",
+    "verifiedAt": "2026-12-23"
+  },
+  {
+    "slug": "canagan-dog-salmon",
+    "species": "dog",
+    "brand": "カナガン（レティシアン）",
+    "name": "カナガンドッグフード サーモン",
+    "category": "プレミアム・グレインフリー（魚主原料）",
+    "lifeStages": [
+      "puppy",
+      "adult",
+      "senior"
+    ],
+    "packageGrams": 2000,
+    "priceYen": 5456,
+    "priceType": "公式通販通常価格（税込）",
+    "priceNote": "税抜4,960円。定期コース・まとめ買い割引あり（公式ページ参照）。",
+    "otherPackages": [],
+    "kcalPer100g": 380,
+    "feedingGuideBasis": "成犬（1歳〜）およびシニア犬（7歳〜）公式給与量目安",
+    "feedingTable": [
+      {
+        "weightKg": 1,
+        "gramsPerDay": 30
+      },
+      {
+        "weightKg": 5,
+        "gramsPerDay": 80
+      },
+      {
+        "weightKg": 6,
+        "gramsPerDay": 90
+      },
+      {
+        "weightKg": 10,
+        "gramsPerDay": 120
+      },
+      {
+        "weightKg": 11,
+        "gramsPerDay": 127
+      },
+      {
+        "weightKg": 15,
+        "gramsPerDay": 150
+      },
+      {
+        "weightKg": 16,
+        "gramsPerDay": 160
+      },
+      {
+        "weightKg": 20,
+        "gramsPerDay": 200
+      },
+      {
+        "weightKg": 25,
+        "gramsPerDay": 245
+      },
+      {
+        "weightKg": 30,
+        "gramsPerDay": 290
+      },
+      {
+        "weightKg": 35,
+        "gramsPerDay": 330
+      }
+    ],
+    "stageTables": {
+      "senior": [
+        {
+          "weightKg": 1,
+          "gramsPerDay": 28
+        },
+        {
+          "weightKg": 5,
+          "gramsPerDay": 76
+        },
+        {
+          "weightKg": 6,
+          "gramsPerDay": 85
+        },
+        {
+          "weightKg": 10,
+          "gramsPerDay": 114
+        },
+        {
+          "weightKg": 15,
+          "gramsPerDay": 142
+        },
+        {
+          "weightKg": 20,
+          "gramsPerDay": 190
+        },
+        {
+          "weightKg": 25,
+          "gramsPerDay": 232
+        },
+        {
+          "weightKg": 30,
+          "gramsPerDay": 275
+        },
+        {
+          "weightKg": 35,
+          "gramsPerDay": 313
+        }
+      ]
+    },
+    "highlights": [
+      "スコティッシュサーモン・ニシン・マス・白身魚使用の魚レシピ",
+      "シニア犬（7歳〜）専用の公式給与量目安も公表",
+      "鶏肉アレルギー配慮やローテーション候補として人気"
+    ],
+    "affiliateChannel": "asp",
+    "officialUrl": "https://www.canagandogfood.co.jp/",
+    "amazonKeyword": "カナガンドッグフード サーモン 2kg",
+    "sourceUrl": "https://www.canagan.jp/products/dog",
+    "feedingSourceUrl": "https://www.canagandogfood.co.jp/",
+    "verifiedAt": "2026-12-23"
+  },
+  {
+    "slug": "royal-canin-mini-indoor-adult",
+    "species": "dog",
+    "brand": "ロイヤルカナン",
+    "name": "ミニ インドア アダルト（室内 小型成犬用）",
+    "category": "総合栄養食・室内小型犬用",
+    "lifeStages": [
+      "adult"
+    ],
+    "packageGrams": 2000,
+    "priceYen": 4352,
+    "priceType": "ロイヤルカナン公式通販価格（税込）",
+    "priceNote": "2kg基準。800g（2,105円）・4kg（7,977円）・8kg（15,788円）あり。",
+    "otherPackages": [
+      {
+        "grams": 800,
+        "priceYen": 2105
+      },
+      {
+        "grams": 4000,
+        "priceYen": 7977
+      },
+      {
+        "grams": 8000,
+        "priceYen": 15788
+      }
+    ],
+    "kcalPer100g": null,
+    "feedingGuideBasis": "公式給与量ガイド「運動する」（標準活動量）",
+    "feedingTable": [
+      {
+        "weightKg": 2,
+        "gramsPerDay": 49
+      },
+      {
+        "weightKg": 3,
+        "gramsPerDay": 67
+      },
+      {
+        "weightKg": 4,
+        "gramsPerDay": 83
+      },
+      {
+        "weightKg": 5,
+        "gramsPerDay": 98
+      },
+      {
+        "weightKg": 6,
+        "gramsPerDay": 112
+      },
+      {
+        "weightKg": 7,
+        "gramsPerDay": 126
+      },
+      {
+        "weightKg": 8,
+        "gramsPerDay": 139
+      },
+      {
+        "weightKg": 9,
+        "gramsPerDay": 152
+      },
+      {
+        "weightKg": 10,
+        "gramsPerDay": 164
+      }
+    ],
+    "highlights": [
+      "室内で生活する小型成犬（生後10ヵ月齢以上・成犬時体重10kgまで）向け",
+      "4kg・8kgの大容量パックを選ぶと1gあたり単価を抑えられる",
+      "Amazon定期おトク便の定番ラインナップ"
+    ],
+    "affiliateChannel": "amazon",
+    "officialUrl": "https://www.royalcanin.com/jp-shop/dogs/products/retail-products/mini-indoor-adult-2434",
+    "amazonKeyword": "ロイヤルカナン ミニ インドア アダルト 2kg",
+    "sourceUrl": "https://www.royalcanin.com/jp-shop/dogs/products/retail-products/mini-indoor-adult-2434",
+    "verifiedAt": "2026-12-23"
+  },
+  {
+    "slug": "royal-canin-mini-sterilised",
+    "species": "dog",
+    "brand": "ロイヤルカナン",
+    "name": "ミニ ステアライズド（避妊・去勢後 小型犬用）",
+    "category": "総合栄養食・避妊去勢後ケア",
+    "lifeStages": [
+      "adult"
+    ],
+    "packageGrams": 2000,
+    "priceYen": 5223,
+    "priceType": "ロイヤルカナン公式通販価格（税込）",
+    "priceNote": "2kg基準。800g（2,529円）・4kg（9,562円）・8kg（18,952円）あり。",
+    "otherPackages": [
+      {
+        "grams": 800,
+        "priceYen": 2529
+      },
+      {
+        "grams": 4000,
+        "priceYen": 9562
+      },
+      {
+        "grams": 8000,
+        "priceYen": 18952
+      }
+    ],
+    "kcalPer100g": null,
+    "feedingGuideBasis": "公式給与量ガイド「運動する犬」（標準）",
+    "feedingTable": [
+      {
+        "weightKg": 1,
+        "gramsPerDay": 28
+      },
+      {
+        "weightKg": 2,
+        "gramsPerDay": 46
+      },
+      {
+        "weightKg": 3,
+        "gramsPerDay": 63
+      },
+      {
+        "weightKg": 4,
+        "gramsPerDay": 78
+      },
+      {
+        "weightKg": 5,
+        "gramsPerDay": 92
+      },
+      {
+        "weightKg": 6,
+        "gramsPerDay": 106
+      },
+      {
+        "weightKg": 7,
+        "gramsPerDay": 119
+      },
+      {
+        "weightKg": 8,
+        "gramsPerDay": 131
+      },
+      {
+        "weightKg": 9,
+        "gramsPerDay": 143
+      },
+      {
+        "weightKg": 10,
+        "gramsPerDay": 155
+      }
+    ],
+    "highlights": [
+      "避妊・去勢後の太りやすい小型犬向けの栄養設計",
+      "体重1kg刻みの細かい公式給与量ガイドを公表",
+      "4kg・8kgパックで継続コストをさらに圧縮可能"
+    ],
+    "affiliateChannel": "amazon",
+    "officialUrl": "https://www.royalcanin.com/jp-shop/dogs/products/retail-products/mini-sterilised-3185",
+    "amazonKeyword": "ロイヤルカナン ミニ ステアライズド 2kg",
+    "sourceUrl": "https://www.royalcanin.com/jp-shop/dogs/products/retail-products/mini-sterilised-3185",
+    "verifiedAt": "2026-12-23"
+  },
+  {
+    "slug": "royal-canin-mini-indoor-puppy",
+    "species": "dog",
+    "brand": "ロイヤルカナン",
+    "name": "ミニ インドア パピー（室内 小型子犬用）",
+    "category": "総合栄養食・子犬用",
+    "lifeStages": [
+      "puppy"
+    ],
+    "packageGrams": 2000,
+    "priceYen": 4597,
+    "priceType": "ロイヤルカナン公式通販価格（税込）",
+    "priceNote": "2kg基準。800g（2,232円）・4kg（8,459円）あり。",
+    "otherPackages": [
+      {
+        "grams": 800,
+        "priceYen": 2232
+      },
+      {
+        "grams": 4000,
+        "priceYen": 8459
+      }
+    ],
+    "kcalPer100g": null,
+    "feedingGuideBasis": "公式給与量ガイド（4ヵ月齢・成犬時体重別目安）",
+    "feedingTable": [
+      {
+        "weightKg": 2,
+        "gramsPerDay": 57
+      },
+      {
+        "weightKg": 4,
+        "gramsPerDay": 95
+      },
+      {
+        "weightKg": 6,
+        "gramsPerDay": 129
+      },
+      {
+        "weightKg": 8,
+        "gramsPerDay": 159
+      },
+      {
+        "weightKg": 10,
+        "gramsPerDay": 188
+      }
+    ],
+    "highlights": [
+      "生後10ヵ月齢までの室内小型子犬専用フード",
+      "成長期に必要なエネルギー・消化サポート設計",
+      "成犬時予測体重と月齢から正確な給与量を把握可能"
+    ],
+    "affiliateChannel": "amazon",
+    "officialUrl": "https://www.royalcanin.com/jp-shop/dogs/products/retail-products/mini-indoor-puppy-2433",
+    "amazonKeyword": "ロイヤルカナン ミニ インドア パピー 2kg",
+    "sourceUrl": "https://www.royalcanin.com/jp-shop/dogs/products/retail-products/mini-indoor-puppy-2433",
+    "verifiedAt": "2026-12-23"
+  },
+  {
+    "slug": "royal-canin-mini-ageing-12",
+    "species": "dog",
+    "brand": "ロイヤルカナン",
+    "name": "ミニ エイジング 12+（室内 小型高齢犬用）",
+    "category": "総合栄養食・シニア犬用",
+    "lifeStages": [
+      "senior"
+    ],
+    "packageGrams": 1500,
+    "priceYen": 3803,
+    "priceType": "ロイヤルカナン公式通販価格（税込）",
+    "priceNote": "1.5kg基準。800g（2,206円）・3.5kg（7,442円）あり。",
+    "otherPackages": [
+      {
+        "grams": 800,
+        "priceYen": 2206
+      },
+      {
+        "grams": 3500,
+        "priceYen": 7442
+      }
+    ],
+    "kcalPer100g": null,
+    "feedingGuideBasis": "公式給与量ガイド「運動する犬」（標準）",
+    "feedingTable": [
+      {
+        "weightKg": 2,
+        "gramsPerDay": 48
+      },
+      {
+        "weightKg": 4,
+        "gramsPerDay": 81
+      },
+      {
+        "weightKg": 6,
+        "gramsPerDay": 109
+      },
+      {
+        "weightKg": 7,
+        "gramsPerDay": 123
+      },
+      {
+        "weightKg": 8,
+        "gramsPerDay": 136
+      },
+      {
+        "weightKg": 9,
+        "gramsPerDay": 148
+      },
+      {
+        "weightKg": 10,
+        "gramsPerDay": 161
+      }
+    ],
+    "highlights": [
+      "12歳以上の高齢小型犬の健康維持に配慮したレシピ",
+      "ふやかして与えやすい粒設計",
+      "3.5kgパックなら100g単価を約16%抑えられる"
+    ],
+    "affiliateChannel": "amazon",
+    "officialUrl": "https://www.royalcanin.com/jp-shop/dogs/products/retail-products/mini-ageing-12%2b-1007",
+    "amazonKeyword": "ロイヤルカナン ミニ エイジング 12+ 1.5kg",
+    "sourceUrl": "https://www.royalcanin.com/jp-shop/dogs/products/retail-products/mini-ageing-12%2b-1007",
+    "verifiedAt": "2026-12-23"
+  },
+  {
+    "slug": "royal-canin-medium-adult",
+    "species": "dog",
+    "brand": "ロイヤルカナン",
+    "name": "ミディアム アダルト（中型成犬用）",
+    "category": "総合栄養食・中型犬用",
+    "lifeStages": [
+      "adult"
+    ],
+    "packageGrams": 4000,
+    "priceYen": 7977,
+    "priceType": "ロイヤルカナン公式通販価格（税込）",
+    "priceNote": "4kg基準。10kg（18,351円）あり。",
+    "otherPackages": [
+      {
+        "grams": 10000,
+        "priceYen": 18351
+      }
+    ],
+    "kcalPer100g": null,
+    "feedingGuideBasis": "公式給与量ガイド「運動する犬」（体重11〜25kg）",
+    "feedingTable": [
+      {
+        "weightKg": 11,
+        "gramsPerDay": 173
+      },
+      {
+        "weightKg": 12,
+        "gramsPerDay": 185
+      },
+      {
+        "weightKg": 14,
+        "gramsPerDay": 207
+      },
+      {
+        "weightKg": 16,
+        "gramsPerDay": 229
+      },
+      {
+        "weightKg": 18,
+        "gramsPerDay": 250
+      },
+      {
+        "weightKg": 19,
+        "gramsPerDay": 260
+      },
+      {
+        "weightKg": 20,
+        "gramsPerDay": 271
+      },
+      {
+        "weightKg": 22,
+        "gramsPerDay": 291
+      },
+      {
+        "weightKg": 24,
+        "gramsPerDay": 310
+      },
+      {
+        "weightKg": 25,
+        "gramsPerDay": 320
+      }
+    ],
+    "highlights": [
+      "体重11〜25kgの中型成犬（フレンチブルドッグ・大柄な柴犬等）向け",
+      "4kg／10kgの大容量設計で中型犬の月額コスパに優れる",
+      "10kgパックなら100gあたり約184円（公式通販基準）"
+    ],
+    "affiliateChannel": "amazon",
+    "officialUrl": "https://www.royalcanin.com/jp-shop/dogs/products/retail-products/medium-adult-3004",
+    "amazonKeyword": "ロイヤルカナン ミディアム アダルト 4kg",
+    "sourceUrl": "https://www.royalcanin.com/jp-shop/dogs/products/retail-products/medium-adult-3004",
+    "verifiedAt": "2026-12-23"
+  },
+  {
+    "slug": "canagan-cat-chicken",
+    "species": "cat",
+    "brand": "カナガン（レティシアン）",
+    "name": "カナガンキャットフード チキン",
+    "category": "プレミアム・グレインフリー",
+    "lifeStages": [
+      "puppy",
+      "adult",
+      "senior"
+    ],
+    "packageGrams": 1500,
+    "priceYen": 5456,
+    "priceType": "公式通販通常価格（税込）",
+    "priceNote": "税抜4,960円。定期コース・まとめ買い割引あり（公式ページ参照）。",
+    "otherPackages": [],
+    "kcalPer100g": 405,
+    "feedingGuideBasis": "成猫（1歳〜）公式給与量目安（1-2kg:25-35g〜7kg:75-83g）",
+    "feedingTable": [
+      {
+        "weightKg": 1,
+        "gramsPerDay": 25
+      },
+      {
+        "weightKg": 2,
+        "gramsPerDay": 35
+      },
+      {
+        "weightKg": 3,
+        "gramsPerDay": 42
+      },
+      {
+        "weightKg": 4,
+        "gramsPerDay": 50
+      },
+      {
+        "weightKg": 5,
+        "gramsPerDay": 60
+      },
+      {
+        "weightKg": 6,
+        "gramsPerDay": 70
+      },
+      {
+        "weightKg": 7,
+        "gramsPerDay": 75
+      }
+    ],
+    "highlights": [
+      "放し飼いチキンを主原料とした高タンパク・グレインフリー設計",
+      "全猫種・全年齢対応（子猫2ヶ月〜シニア猫まで）",
+      "高カロリー（405kcal/100g）のため1日の給与量が比較的少なめ"
+    ],
+    "affiliateChannel": "asp",
+    "officialUrl": "https://www.canagancatfood.co.jp/cart",
+    "amazonKeyword": "カナガンキャットフード チキン 1.5kg",
+    "sourceUrl": "https://www.canagan.jp/products/detail/3001/LAE00012/",
+    "feedingSourceUrl": "https://www.canagancatfood.co.jp/cart",
+    "verifiedAt": "2026-12-23"
+  },
+  {
+    "slug": "royal-canin-cat-indoor",
+    "species": "cat",
+    "brand": "ロイヤルカナン",
+    "name": "インドア（室内 成猫用）",
+    "category": "総合栄養食・室内成猫用",
+    "lifeStages": [
+      "adult"
+    ],
+    "packageGrams": 2000,
+    "priceYen": 4875,
+    "priceType": "ロイヤルカナン公式通販価格（税込）",
+    "priceNote": "2kg基準。400g（1,185円）・4kg（8,663円）・10kg（21,529円）あり。",
+    "otherPackages": [
+      {
+        "grams": 400,
+        "priceYen": 1185
+      },
+      {
+        "grams": 4000,
+        "priceYen": 8663
+      },
+      {
+        "grams": 10000,
+        "priceYen": 21529
+      }
+    ],
+    "kcalPer100g": 374,
+    "feedingGuideBasis": "公式給与量ガイド「標準体型の猫・ドライのみ」",
+    "feedingTable": [
+      {
+        "weightKg": 3,
+        "gramsPerDay": 45
+      },
+      {
+        "weightKg": 4,
+        "gramsPerDay": 56
+      },
+      {
+        "weightKg": 5,
+        "gramsPerDay": 65
+      },
+      {
+        "weightKg": 6,
+        "gramsPerDay": 74
+      }
+    ],
+    "highlights": [
+      "室内で生活する運動量の少ない成猫（生後12ヵ月齢〜7歳）の定番",
+      "超高消化性タンパク（L.I.P.）配合で便のニオイ軽減に配慮",
+      "4kg・10kgパックを選ぶと多頭飼いでも月額単価を抑えやすい"
+    ],
+    "affiliateChannel": "amazon",
+    "officialUrl": "https://www.royalcanin.com/jp-shop/cats/products/retail-products/indoor-27-2529",
+    "amazonKeyword": "ロイヤルカナン インドア 猫 2kg",
+    "sourceUrl": "https://www.royalcanin.com/jp-shop/cats/products/retail-products/indoor-27-2529",
+    "verifiedAt": "2026-12-23"
+  },
+  {
+    "slug": "royal-canin-cat-sterilised",
+    "species": "cat",
+    "brand": "ロイヤルカナン",
+    "name": "ステアライズド（避妊・去勢後 成猫用）",
+    "category": "総合栄養食・避妊去勢後ケア",
+    "lifeStages": [
+      "adult"
+    ],
+    "packageGrams": 2000,
+    "priceYen": 5360,
+    "priceType": "ロイヤルカナン公式通販価格（税込）",
+    "priceNote": "2kg基準。400g（1,296円）・4kg（9,549円）あり。",
+    "otherPackages": [
+      {
+        "grams": 400,
+        "priceYen": 1296
+      },
+      {
+        "grams": 4000,
+        "priceYen": 9549
+      }
+    ],
+    "kcalPer100g": 363,
+    "feedingGuideBasis": "公式給与量ガイド「標準体型の猫・ドライのみ」",
+    "feedingTable": [
+      {
+        "weightKg": 3,
+        "gramsPerDay": 47
+      },
+      {
+        "weightKg": 4,
+        "gramsPerDay": 57
+      },
+      {
+        "weightKg": 5,
+        "gramsPerDay": 67
+      },
+      {
+        "weightKg": 6,
+        "gramsPerDay": 76
+      }
+    ],
+    "highlights": [
+      "避妊・去勢後の成猫（生後12ヵ月齢〜7歳）の体重管理に特化",
+      "適正な脂肪量と高タンパク設計で満足感を維持",
+      "4kg袋なら2kg袋比で100gあたり約11%お得"
+    ],
+    "affiliateChannel": "amazon",
+    "officialUrl": "https://www.royalcanin.com/jp-shop/cats/products/retail-products/sterilised-37-2537",
+    "amazonKeyword": "ロイヤルカナン ステアライズド 猫 2kg",
+    "sourceUrl": "https://www.royalcanin.com/jp-shop/cats/products/retail-products/sterilised-37-2537",
+    "verifiedAt": "2026-12-23"
+  },
+  {
+    "slug": "royal-canin-cat-kitten",
+    "species": "cat",
+    "brand": "ロイヤルカナン",
+    "name": "キトン（成長後期 子猫用）",
+    "category": "総合栄養食・子猫用",
+    "lifeStages": [
+      "puppy"
+    ],
+    "packageGrams": 2000,
+    "priceYen": 5160,
+    "priceType": "ロイヤルカナン公式通販価格（税込）",
+    "priceNote": "2kg基準。400g（1,247円）・10kg（23,707円）あり。",
+    "otherPackages": [
+      {
+        "grams": 400,
+        "priceYen": 1247
+      },
+      {
+        "grams": 10000,
+        "priceYen": 23707
+      }
+    ],
+    "kcalPer100g": null,
+    "feedingGuideBasis": "公式給与量ガイド「ドライ製品だけを給与する場合」",
+    "feedingTable": [
+      {
+        "weightKg": 0.4,
+        "gramsPerDay": 29
+      },
+      {
+        "weightKg": 1,
+        "gramsPerDay": 49
+      },
+      {
+        "weightKg": 1.3,
+        "gramsPerDay": 61
+      },
+      {
+        "weightKg": 2,
+        "gramsPerDay": 67
+      },
+      {
+        "weightKg": 2.3,
+        "gramsPerDay": 70
+      },
+      {
+        "weightKg": 2.9,
+        "gramsPerDay": 67
+      },
+      {
+        "weightKg": 3.1,
+        "gramsPerDay": 65
+      },
+      {
+        "weightKg": 4,
+        "gramsPerDay": 51
+      }
+    ],
+    "highlights": [
+      "生後12ヵ月齢までの成長後期の子猫専用ドライフード",
+      "成長ピーク（5〜6ヶ月頃）の給与量増加も公式表ベースで把握可能",
+      "400gのお試しサイズから2kg・10kgまで展開"
+    ],
+    "affiliateChannel": "amazon",
+    "officialUrl": "https://www.royalcanin.com/jp-shop/cats/products/retail-products/kitten-2522",
+    "amazonKeyword": "ロイヤルカナン キトン 2kg",
+    "sourceUrl": "https://www.royalcanin.com/jp-shop/cats/products/retail-products/kitten-2522",
+    "verifiedAt": "2026-12-23"
+  },
+  {
+    "slug": "royal-canin-cat-indoor-7plus",
+    "species": "cat",
+    "brand": "ロイヤルカナン",
+    "name": "インドア 7+（室内 中高齢猫用）",
+    "category": "総合栄養食・シニア猫用",
+    "lifeStages": [
+      "senior"
+    ],
+    "packageGrams": 1500,
+    "priceYen": 4025,
+    "priceType": "ロイヤルカナン公式通販価格（税込）",
+    "priceNote": "1.5kg基準。400g（1,185円）・3.5kg（7,703円）あり。",
+    "otherPackages": [
+      {
+        "grams": 400,
+        "priceYen": 1185
+      },
+      {
+        "grams": 3500,
+        "priceYen": 7703
+      }
+    ],
+    "kcalPer100g": null,
+    "feedingGuideBasis": "公式給与量ガイド「標準体型の猫・ドライのみ」",
+    "feedingTable": [
+      {
+        "weightKg": 3,
+        "gramsPerDay": 45
+      },
+      {
+        "weightKg": 4,
+        "gramsPerDay": 55
+      },
+      {
+        "weightKg": 5,
+        "gramsPerDay": 65
+      },
+      {
+        "weightKg": 6,
+        "gramsPerDay": 74
+      }
+    ],
+    "highlights": [
+      "7歳〜12歳の室内飼い中高齢猫向け",
+      "腎臓の健康維持に配慮した適切なリン含有量",
+      "3.5kgパックなら100g単価を約18%抑えられる"
+    ],
+    "affiliateChannel": "amazon",
+    "officialUrl": "https://www.royalcanin.com/jp-shop/cats/products/retail-products/indoor-7%2b-2548",
+    "amazonKeyword": "ロイヤルカナン インドア 7+ 1.5kg",
+    "sourceUrl": "https://www.royalcanin.com/jp-shop/cats/products/retail-products/indoor-7%2b-2548",
+    "verifiedAt": "2026-12-23"
+  }
+]
