@@ -66,8 +66,8 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
             <p className="leading-relaxed text-slate-500">
               当サイト（{site.name}）は、メーカー公式サイトおよび公式通販ページで公開されている給与量表・内容量・価格などの一次情報のみをもとに、1日・月額の目安コストを算出しています。当サイトはAmazonのアソシエイトとして適格販売により収入を得ています。
             </p>
-            <p className="text-slate-400">
-              © 2026 {site.operator} / {site.name}（データ確認日：{site.verifiedDate}）
+            <p className="text-center text-slate-400">
+              {"© 2026 ペトコス（PetCos）"}
             </p>
           </div>
         </footer>
